@@ -76,7 +76,7 @@ You have been provided with a relational database containing five tables.
 | quantity | INT | Number purchased |
 | unit_price | DECIMAL | Price at time of purchase |
 
----
+![DataBases](/Exercises/img/retail.jpg)
 
 # Part 3: SQL Challenges
 
